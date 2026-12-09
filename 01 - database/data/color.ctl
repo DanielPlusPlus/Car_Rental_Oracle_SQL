@@ -1,0 +1,10 @@
+LOAD DATA
+INFILE 'color.csv'   
+REPLACE
+INTO TABLE Kolor
+FIELDS TERMINATED BY ';'
+TRAILING NULLCOLS
+(
+	id_koloru INTEGER EXTERNAL,
+	nazwa_koloru CHAR
+)

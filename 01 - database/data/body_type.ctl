@@ -1,0 +1,10 @@
+LOAD DATA
+INFILE 'body_type.csv'   
+REPLACE
+INTO TABLE Typ_nadwozia
+FIELDS TERMINATED BY ';'
+TRAILING NULLCOLS
+(
+	id_typu_nadwozia INTEGER EXTERNAL,
+	nazwa_typu CHAR
+)

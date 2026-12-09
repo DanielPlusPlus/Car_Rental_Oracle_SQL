@@ -1,0 +1,10 @@
+LOAD DATA
+INFILE 'category.csv'
+REPLACE
+INTO TABLE Kategoria
+FIELDS TERMINATED BY ';'
+TRAILING NULLCOLS
+(
+	id_kategorii INTEGER EXTERNAL,
+	nazwa_kategorii CHAR
+)
