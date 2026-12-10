@@ -19,11 +19,11 @@ This repository contains an Oracle SQL and PL/SQL project developed for a car re
 
 **Database schema**
 
-![Database diagram](screenshots/database_diagram.png)
+![Database diagram](screenshots/database_diagram.png?v3)
 
 **Data warehouse schema**
 
-![Data warehouse diagram](screenshots/data_warehouse_diagram.png)
+![Data warehouse diagram](screenshots/data_warehouse_diagram.png?v3)
 
 ### Database Entities
 
@@ -158,11 +158,11 @@ To repozytorium zawiera projekt wykonany w Oracle SQL i PL/SQL na potrzeby wypo�
 
 **Schemat bazy danych**
 
-![Diagram bazy danych](screenshots/database_diagram.png)
+![Diagram bazy danych](screenshots/database_diagram.png?v3)
 
 **Schemat hurtowni danych**
 
-![Diagram hurtowni danych](screenshots/data_warehouse_diagram.png)
+![Diagram hurtowni danych](screenshots/data_warehouse_diagram.png?v3)
 
 ### Encje występujące w bazie danych
 
