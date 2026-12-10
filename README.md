@@ -4,9 +4,7 @@
 
 ### Overview
 
-This repository contains an Oracle SQL project for a car rental business. It includes a relational database, sample data, a data warehouse, and analytical SQL queries for both.
-The project was completed during the second year of studies at Kielce University of Technology. The original project description is available in [docs/project_description.pdf](docs/project_description.pdf) (in Polish).
-The project aimed to compare query execution speed in the database and the data warehouse, and to demonstrate that the data warehouse performs analytical queries faster. The report documents the database schema, the transfer of data into the warehouse, and the analytical query topics covered by this repository.
+This repository contains an Oracle SQL and PL/SQL project developed for a car rental business. It includes a relational database, sample data, a data warehouse, and analytical SQL queries for both models. The work was carried out during the second year of studies at Kielce University of Technology. The original description is available in [docs/project_description.pdf] (in Polish). Its aim was to compare query execution times in the database and the data warehouse and demonstrate that the data warehouse provides faster execution of analytical queries. The documentation describes the database schema, the data transfer process to the warehouse, and the topics covered by the analytical queries included in this repository.
 
 ### Features
 
@@ -145,10 +143,7 @@ These scripts delete database objects and their data. Run them only when you int
 
 ### Opis
 
-Repozytorium zawiera projekt Oracle SQL dotyczący wypożyczalni samochodów. Obejmuje relacyjną bazę danych, przykładowe dane, hurtownię danych oraz zapytania analityczne dla obu modeli.
-Projekt zrealizowano podczas II roku studiów na Politechnice Świętokrzyskiej. Oryginalny opis projektu znajduje się w pliku [docs/project_description.pdf](docs/project_description.pdf) (w języku polskim).
-
-Celem projektu było porównanie szybkości wykonywania zapytań w bazie danych i hurtowni danych oraz wykazanie, że hurtownia szybciej wykonuje zapytania analityczne. Dokumentacja opisuje schemat bazy danych, przenoszenie danych do hurtowni oraz tematy zapytań analitycznych przedstawionych w repozytorium.
+To repozytorium zawiera projekt wykonany w Oracle SQL i PL/SQL na potrzeby wypożyczalni samochodów. Obejmuje relacyjną bazę danych, przykładowe dane, hurtownię danych oraz zapytania analityczne dla obu modeli. Prace zrealizowano podczas II roku studiów na Politechnice Świętokrzyskiej. Oryginalny opis znajduje się w pliku [docs/project_description.pdf] (w języku polskim). Jego celem było porównanie czasu wykonywania zapytań w bazie danych i hurtowni danych oraz wykazanie, że hurtownia danych zapewnia szybsze wykonywanie zapytań analitycznych. Dokumentacja opisuje schemat bazy danych, proces przenoszenia danych do hurtowni oraz zagadnienia poruszane w zapytaniach analitycznych zamieszczonych w repozytorium.
 
 ### Funkcjonalności
 
