@@ -19,7 +19,7 @@ This repository contains an Oracle SQL and PL/SQL project developed for a car re
 
 **Database schema**
 
-![Database diagram](screenshots/database_diagram.png)
+![Database diagram](screenshots/database_diagram.png?v2)
 
 **Data warehouse schema**
 
@@ -158,7 +158,7 @@ To repozytorium zawiera projekt wykonany w Oracle SQL i PL/SQL na potrzeby wypo≈
 
 **Schemat bazy danych**
 
-![Diagram bazy danych](screenshots/database_diagram.png)
+![Diagram bazy danych](screenshots/database_diagram.png?v2)
 
 **Schemat hurtowni danych**
 
